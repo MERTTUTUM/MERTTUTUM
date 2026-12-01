@@ -4,7 +4,7 @@
 
 <h2 align="center">👨‍💻 Who am i</h2>
 <p align="center">
-  <samp> I've been programming t-sql for 3 years. And I've been working on python programming for 6 months. I continue to work on new       projects.
+  <samp> Hello! 👋I am a PL/SQL Developer who enjoys working with databases and turning data into meaningful insights. In my daily work, I focus on complex SQL queries, performance optimization, and data integration projects.My ultimate goal, however, is to make a broader impact in the data field and build a strong career in data science and analytics. I am continuously developing my skills in areas like machine learning, data analysis, and visualization, and I enjoy applying what I learn to real-world projects.I am a professional who is open to new technologies, eager to learn, and collaborative
   </samp>
   <br> <br>
   <img src="https://komarev.com/ghpvc/?username=MERTTUTUM" alt="https://github.com/MERTTUTUM" />
